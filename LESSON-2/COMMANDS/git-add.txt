@@ -1,0 +1,14 @@
+#git-add
+# Random text generator function
+def generate_random_text():
+    import random
+    
+    # List of sample words to create random text from
+    words = ["the", "quick", "brown", "fox", "jumps", "over", "lazy", "dog",
+             "coding", "is", "fun", "python", "programming", "random", "text"]
+             
+    # Generate 10 random words
+    text = " ".join(random.choices(words, k=10))
+    
+    return text
+    

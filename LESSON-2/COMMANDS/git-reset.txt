@@ -1,0 +1,15 @@
+#git-reset
+# 1. Version Control: Git allows you to track changes in your code over time,
+# making it easy to revert to previous versions if something goes wrong
+
+# 2. Collaboration: Multiple developers can work on the same project simultaneously 
+# without interfering with each other's work through branches
+
+# 3. Backup & Recovery: Git provides a distributed backup system - every developer
+# has a complete copy of the project history locally
+
+# 4. Industry Standard: Git is the most widely used version control system in the
+# software industry - essential skill for professional developers
+
+# 5. Project Management: Git helps manage different versions of code, track bugs,
+# and maintain separate features through branching and merging capabilities
